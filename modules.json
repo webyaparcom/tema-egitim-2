@@ -130,7 +130,7 @@
       "category": "contact",
       "id": "t6ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -267,8 +267,8 @@
       "category": "page",
       "id": "t6pd01",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
@@ -637,83 +637,101 @@
         "karartmaRenk": "#0b0d12",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "Kademeler",
+          "en": "Levels",
+          "ar": "المراحل"
+        },
+        "title": {
+          "tr": "Her yaşa uygun eğitim kademesi",
+          "en": "A level for every age",
+          "ar": "مرحلة تعليمية لكل عمر"
+        },
+        "description": {
+          "tr": "Kademelere göre program, sınıf yapısı ve rehberlik desteği.",
+          "en": "Programme, class structure and guidance support by level.",
+          "ar": "البرنامج وبنية الصفوف والدعم الإرشادي بحسب المرحلة."
+        }
       },
       "data": [
         {
-          "ikon": "toys",
-          "baslik": {
+          "icon": "toys",
+          "name": {
             "tr": "Anaokulu",
             "en": "Kindergarten",
             "ar": "الروضة"
           },
-          "metin": {
+          "description": {
             "tr": "Oyun temelli öğrenme, küçük gruplar ve güvenli ortam.",
             "en": "Play-based learning, small groups and a safe setting.",
             "ar": "تعلّم قائم على اللعب ومجموعات صغيرة وبيئة آمنة."
           }
         },
         {
-          "ikon": "menu_book",
-          "baslik": {
+          "icon": "menu_book",
+          "name": {
             "tr": "İlkokul",
             "en": "Primary school",
             "ar": "المرحلة الابتدائية"
           },
-          "metin": {
+          "description": {
             "tr": "Temel okuma-yazma, matematik ve fen becerileri; haftalık rehberlik saati.",
             "en": "Core literacy, maths and science skills; a weekly guidance hour.",
             "ar": "مهارات القراءة والكتابة والرياضيات والعلوم؛ وساعة إرشاد أسبوعية."
           }
         },
         {
-          "ikon": "science",
-          "baslik": {
+          "icon": "science",
+          "name": {
             "tr": "Ortaokul",
             "en": "Middle school",
             "ar": "المرحلة المتوسطة"
           },
-          "metin": {
+          "description": {
             "tr": "Proje tabanlı çalışmalar, laboratuvar uygulamaları ve yabancı dil.",
             "en": "Project-based work, laboratory practice and a foreign language.",
             "ar": "أعمال قائمة على المشاريع وتطبيقات مخبرية ولغة أجنبية."
           }
         },
         {
-          "ikon": "workspace_premium",
-          "baslik": {
+          "icon": "workspace_premium",
+          "name": {
             "tr": "Lise",
             "en": "High school",
             "ar": "المرحلة الثانوية"
           },
-          "metin": {
+          "description": {
             "tr": "Alan seçimi, akademik danışmanlık ve üniversite hazırlık planı.",
             "en": "Stream selection, academic counselling and a university preparation plan.",
             "ar": "اختيار المسار والإرشاد الأكاديمي وخطة التحضير للجامعة."
           }
         },
         {
-          "ikon": "psychology",
-          "baslik": {
+          "icon": "psychology",
+          "name": {
             "tr": "Rehberlik servisi",
             "en": "Guidance service",
             "ar": "خدمة الإرشاد"
           },
-          "metin": {
+          "description": {
             "tr": "Öğrenci gelişimi için veli ile iş birliği içinde bireysel görüşmeler.",
             "en": "Individual meetings held in cooperation with parents for student development.",
             "ar": "لقاءات فردية بالتعاون مع أولياء الأمور لدعم نمو الطالب."
           }
         },
         {
-          "ikon": "directions_bus",
-          "baslik": {
+          "icon": "directions_bus",
+          "name": {
             "tr": "Servis ve yemek",
             "en": "Transport and meals",
             "ar": "النقل والوجبات"
           },
-          "metin": {
+          "description": {
             "tr": "Güzergâh planı ve aylık yemek listesi velilere önceden duyurulur.",
             "en": "Route plans and the monthly menu are announced to parents in advance.",
             "ar": "تُعلَن خطة المسارات وقائمة الوجبات الشهرية لأولياء الأمور مسبقًا."
@@ -819,8 +837,8 @@
       "name": "SSS Hap Vurgu — vurgu zeminde hap biçimli sorular",
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-primary, #2563eb)",
-        "accent": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -937,7 +955,7 @@
       "local": "body",
       "desing": {
         "img": "egitim-2-bahce.webp",
-        "bgcolor": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Meşe Koleji",
@@ -2139,8 +2157,8 @@
     {
       "name": "Sayfa Sekme — yatay sekme şeridi ve yükseltilmiş içerik kartı",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kenar-cizgili",
         "height": "200",
         "opacity": "0.5",
@@ -3801,7 +3819,88 @@
         "cta_url": "",
         "showsocial": true,
         "bgcolor": "var(--mx-site-bg, #f6f6f3)",
-        "color": "var(--mx-site-text, #17181c)"
+        "color": "var(--mx-site-text, #17181c)",
+        "stil": "acik",
+        "about": {
+          "tr": "Meşe Koleji: anaokulundan liseye küçük sınıflar, önkayıt görüşmesi ve akademik takvim. (Demo site)",
+          "en": "Mese College: small classes from kindergarten to high school, pre-enrolment meetings and the academic calendar. (Demo site)",
+          "ar": "ميشه كوليج: صفوف صغيرة من الروضة إلى الثانوية ولقاء التسجيل المسبق والتقويم الأكاديمي. (موقع تجريبي)"
+        },
+        "address": {
+          "tr": "Eğitim Cd. No: 3, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "3 Egitim Street, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "شارع التعليم رقم 3، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 000 00 00",
+        "email": "kayit@mesekoleji.example",
+        "nlEmail": "kayit@mesekoleji.example",
+        "legal": [
+          {
+            "text": {
+              "tr": "Gizlilik",
+              "en": "Privacy",
+              "ar": "الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "text": {
+              "tr": "Kişisel veriler",
+              "en": "Personal data",
+              "ar": "البيانات الشخصية"
+            },
+            "href": "kisiselveriler"
+          }
+        ],
+        "services": [
+          {
+            "name": {
+              "tr": "Anaokulu",
+              "en": "Kindergarten",
+              "ar": "الروضة"
+            },
+            "href": "kademeler"
+          },
+          {
+            "name": {
+              "tr": "İlkokul",
+              "en": "Primary school",
+              "ar": "المرحلة الابتدائية"
+            },
+            "href": "kademeler"
+          },
+          {
+            "name": {
+              "tr": "Ortaokul",
+              "en": "Middle school",
+              "ar": "المرحلة المتوسطة"
+            },
+            "href": "kademeler"
+          },
+          {
+            "name": {
+              "tr": "Lise",
+              "en": "High school",
+              "ar": "المرحلة الثانوية"
+            },
+            "href": "kademeler"
+          }
+        ],
+        "hours": [
+          {
+            "days": {
+              "tr": "Çalışma saatleri",
+              "en": "Working hours",
+              "ar": "ساعات العمل"
+            },
+            "time": {
+              "tr": "Hafta içi 08:30 – 17:30 · Kayıt görüşmeleri randevuyla",
+              "en": "Weekdays 08:30 – 17:30 · Enrolment meetings by appointment",
+              "ar": "أيام الأسبوع 08:30 – 17:30 · لقاءات التسجيل بموعد"
+            }
+          }
+        ],
+        "nlShow": false
       },
       "data": [],
       "veri": {
